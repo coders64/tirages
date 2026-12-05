@@ -1,5 +1,5 @@
-/* Intrigues — service worker, version df1462cf47 */
-const CACHE = 'intrigues-df1462cf47';
+/* Intrigues — service worker, version ed4c30fa4f */
+const CACHE = 'intrigues-ed4c30fa4f';
 const ESSENTIEL = ['./', 'manifest.webmanifest', 'icones/icone-192.png', 'icones/icone-512.png', 'icones/apple-touch-icon.png'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ESSENTIEL)).then(() => self.skipWaiting()));
