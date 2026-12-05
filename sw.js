@@ -1,12 +1,12 @@
-/* Intrigues — service worker, version ed4c30fa4f */
-const CACHE = 'intrigues-ed4c30fa4f';
+/* Tirages — service worker, version 2e9b95b33f */
+const CACHE = 'tirages-2e9b95b33f';
 const ESSENTIEL = ['./', 'manifest.webmanifest', 'icones/icone-192.png', 'icones/icone-512.png', 'icones/apple-touch-icon.png'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ESSENTIEL)).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', (e) => {
   e.waitUntil(caches.keys()
-    .then((cles) => Promise.all(cles.filter((k) => k.startsWith('intrigues-') && k !== CACHE).map((k) => caches.delete(k))))
+    .then((cles) => Promise.all(cles.filter((k) => k.startsWith('tirages-') && k !== CACHE).map((k) => caches.delete(k))))
     .then(() => self.clients.claim()));
 });
 self.addEventListener('fetch', (e) => {
