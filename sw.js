@@ -1,5 +1,5 @@
-/* Tirages — service worker, version c4d446ef76 */
-const CACHE = 'tirages-c4d446ef76';
+/* Tirages — service worker, version b6198bd6f7 */
+const CACHE = 'tirages-b6198bd6f7';
 const ESSENTIEL = ['./', 'manifest.webmanifest', 'icones/icone-192.png', 'icones/icone-512.png', 'icones/apple-touch-icon.png'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ESSENTIEL)).then(() => self.skipWaiting()));
